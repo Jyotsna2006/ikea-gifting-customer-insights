@@ -13,7 +13,7 @@ An end-to-end data analytics project built using **SQL Server**, **Python (panda
 ---
 ## Dashboard & Project Access
 
-- **Live Interactive Dashboard:** [View Live Report Here](https://app.powerbi.com/view?r=eyJrIjoiMWNiNDY2NzUtZjhlZC00OTBlLWE1ZDQtMTVmMjc5YTkyZDc4IiwidCI6ImRkM2U0NjExLWJlMjktNDg2ZC05ODdkLTViYjE2NzEwZjBhZCJ9)
+- **Live Interactive Report:** [View Live Report Here](https://app.powerbi.com/view?r=eyJrIjoiMWNiNDY2NzUtZjhlZC00OTBlLWE1ZDQtMTVmMjc5YTkyZDc4IiwidCI6ImRkM2U0NjExLWJlMjktNDg2ZC05ODdkLTViYjE2NzEwZjBhZCJ9)
 
 
 ## Project Overview
