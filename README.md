@@ -115,3 +115,22 @@ SELECT
     Customer_ID, Country
 INTO dbo.RetailCombined
 FROM dbo.[Year 2009-2010];
+```
+### Python: RFM Quantile Scoring
+```
+rfm['R_Score'] = pd.qcut(rfm['Recency'], 5, labels=[5, 4, 3, 2, 1]).astype(int)
+rfm['F_Score'] = pd.qcut(rfm['Frequency'].rank(method='first'), 5, labels=[1, 2, 3, 4, 5]).astype(int)
+rfm['M_Score'] = pd.qcut(rfm['Monetary'], 5, labels=[1, 2, 3, 4, 5]).astype(int)
+```
+---
+
+## Conclusion & Business Impact
+This project successfully transformed over 1 million raw transaction records into a structured, decision-ready analytics system. By moving from reactive marketing to data-driven RFM segmentation, the business can now:
+* **Protect Core Revenue:** Focus retention programs on the **Champions** segment, which accounts for ~68% of overall sales.
+* **Proactively Prevent Churn:** Target at-risk customers (50.86% overall churn rate) with automated re-engagement campaigns before total drop-off occurs.
+* **Optimize Budget Allocation:** Shift promotional spend away from low-value/lost segments toward high-potential repeat buyers.
+
+## Next Steps & Future Enhancements
+* **Predictive Churn Modeling:** Upgrade from a static 90-day rule to machine learning algorithms (e.g., Logistic Regression, Random Forest) for dynamic churn probability scoring.
+* **Automated Data Pipeline:** Transition the manual SQL-to-Python export into an automated ETL pipeline using Python or SQL orchestration scripts.
+* **Real-Time Integration:** Connect Power BI directly to a SQL database cloud instance for continuous reporting.
