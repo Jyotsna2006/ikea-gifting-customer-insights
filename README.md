@@ -11,6 +11,10 @@ An end-to-end data analytics project built using **SQL Server**, **Python (panda
 **IKEA Gifting** is a fictional company name used for design and storytelling in this educational portfolio project. It is not affiliated with, endorsed by, or representative of the real IKEA corporation. All financial figures, customer counts, and business metrics shown in this project are derived entirely from a public, anonymized transactional dataset.
 
 ---
+## Dashboard & Project Access
+
+- **Live Interactive Dashboard:** [View Live Report Here](https://app.powerbi.com/view?r=eyJrIjoiMWNiNDY2NzUtZjhlZC00OTBlLWE1ZDQtMTVmMjc5YTkyZDc4IiwidCI6ImRkM2U0NjExLWJlMjktNDg2ZC05ODdkLTViYjE2NzEwZjBhZCJ9)
+
 
 ## Project Overview
 This project simulates an analytics engagement for a UK-based e-commerce brand selling giftware and home decor (**IKEA Gifting**). The objective was to transform over 1 million rows of raw transactional data into an executive-ready business intelligence dashboard. 
